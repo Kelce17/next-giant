@@ -1,0 +1,7 @@
+:HL["/next-giant/_next/static/chunks/1iserqlgmesa8.css","style"]
+:HL["/next-giant/_next/static/chunks/1jlthryj7knzd.css","style"]
+:HC["/",""]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"id","t":"d","k":"iphone-12-refurbished","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"product","h":262240,"c":"$Q2"}]]
+0:{"b":"okUlr3P8gk0-7p8hiyRzz","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

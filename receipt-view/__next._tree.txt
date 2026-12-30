@@ -1,0 +1,6 @@
+:HL["/next-giant/_next/static/chunks/1iserqlgmesa8.css","style"]
+:HL["/next-giant/_next/static/chunks/1jlthryj7knzd.css","style"]
+:HC["/",""]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"receipt-view","h":96,"c":"$Q2"}]]
+0:{"b":"okUlr3P8gk0-7p8hiyRzz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
